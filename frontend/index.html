@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infrastructure Audit and Compliance Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Infrastructure Audit and Compliance Monitoring</h1>
+      <p>Real-time view of audit findings and control status.</p>
+    </header>
+
+    <section>
+      <h2>Audit Findings</h2>
+      <table id="audit-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Service</th>
+            <th>Severity</th>
+            <th>Finding</th>
+            <th>Remediated</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Compliance Controls (SOC2)</h2>
+      <div id="controls"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
